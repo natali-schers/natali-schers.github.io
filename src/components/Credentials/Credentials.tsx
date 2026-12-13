@@ -85,6 +85,19 @@ const credentialCategories: CredentialCategory[] = [
           },
         ],
       },
+      {
+        id: "ia",
+        label: "Inteligência Artificial",
+        credentials: [
+          {
+          year: "2026",
+          title: "Fundamentos da Inteligência Artificial",
+          source: "Senai",
+          type: "Aperfeiçoamento Profissional",
+          imageName: "fundamentos_da_inteligencia_artificial.png"
+          }
+        ]
+      }
     ],
   },
   {
