@@ -28,7 +28,7 @@ export default function Hero() {
           Enviar E-mail
         </ActionLink>
 
-        <ActionLink className="secondary-button" href="https://docs.google.com/document/d/1-USbGBdW7fBtX8kdIBC3kSPEE1YhucVc/edit?usp=sharing&ouid=107287130595669597948&rtpof=true&sd=true" label="Acessar currículo" target="_blank">
+        <ActionLink className="secondary-button" href="https://docs.google.com/document/d/1ONlal47LnowI3qFBbtvU5HecC8-Q7AyBxRKlCEk5NH4/edit?usp=sharing" label="Acessar currículo" target="_blank">
           Acessar Currículo
         </ActionLink>
       </div>
